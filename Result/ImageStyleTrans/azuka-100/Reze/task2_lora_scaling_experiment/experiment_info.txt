@@ -1,0 +1,28 @@
+Experiment Task 2: LoRA Weight Scaling
+============================================================
+
+Date: 2025-12-14 22:00:49
+LoRA Model: ckpt/Azuka.safetensor
+Base Model: runwayml/stable-diffusion-v1-5
+Input Image: inputImage/input4.jpg
+Fixed Random Seed: 42
+
+Prompt: masterpiece, best quality, 1girl, Asuka Langley Soryu, long orange hair, blue eyes, confident expression, plugsuit, red bodysuit, anime style, high quality, detailed
+
+Negative Prompt: low quality, worst quality, normal quality, jpeg artifacts, extra fingers, mutated hands, poorly drawn hands, poorly drawn face, deformed, ugly, blurry, disfigured, out of focus, bad anatomy, bad proportions, text, signature, watermark, username, logo
+
+Fixed Parameters:
+  - strength: 0.8
+  - guidance_scale: 9.0
+  - controlnet_conditioning_scale: 0.7
+  - num_inference_steps: 50
+  - random_seed: 42
+
+LoRA Scale Values Tested:
+  [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.2, 1.5, 1.8, 2.0]
+
+Interpretation:
+  - scale = 0.0: No LoRA effect (base model only)
+  - scale = 0.1-0.9: Partial LoRA effect
+  - scale = 1.0: Full LoRA effect (default)
+  - scale > 1.0: Amplified LoRA effect

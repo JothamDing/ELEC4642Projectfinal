@@ -1,0 +1,20 @@
+Experiment Task 1: Random Seeds Variation
+============================================================
+
+Date: 2025-12-14 22:59:04
+LoRA Model: ckpt/Azuka.safetensor
+Base Model: runwayml/stable-diffusion-v1-5
+Input Image: inputImage/sakiko.png
+
+Prompt: masterpiece, best quality, 1girl, Asuka Langley Soryu, long orange hair, blue eyes, confident expression, plugsuit, red bodysuit, anime style, high quality, detailed
+
+Negative Prompt: low quality, worst quality, normal quality, jpeg artifacts, extra fingers, mutated hands, poorly drawn hands, poorly drawn face, deformed, ugly, blurry, disfigured, out of focus, bad anatomy, bad proportions, text, signature, watermark, username, logo
+
+Parameters:
+  - strength: 0.8
+  - guidance_scale: 9.0
+  - controlnet_conditioning_scale: 0.7
+  - num_inference_steps: 50
+  - LoRA scale: 1.0
+
+Seeds tested: [42, 123, 256, 512, 777, 1024, 2048, 3141, 8888, 9999]
